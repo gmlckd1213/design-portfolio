@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SEOAN DESIGN — Architecture & Design Studio</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100;300;400;500;700;900&family=Montserrat:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="navbar" id="navbar">
+    <div class="nav-container">
+        <a href="/" class="logo">
+            <span class="logo-text">SEOAN</span>
+        </a>
+        <div class="nav-links" id="navLinks">
+            <a href="/" class="active">Home</a>
+            <a href="/projects">Projects</a>
+            <a href="/about">About</a>
+        </div>
+        <button class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+    <div class="hero-visual">
+        <div class="hero-visual-bg"></div>
+        <div class="hero-gradient"></div>
+    </div>
+
+    <div class="hero-content">
+        <p class="hero-label">Architecture &amp; Design Studio</p>
+        <h1 class="hero-title">Design that<br><em>shapes</em> space</h1>
+        <p class="hero-desc">
+            공간의 본질을 탐구하고, 구조와 미학의 경계를 넘어<br>
+            새로운 건축적 경험을 창조합니다.
+        </p>
+    </div>
+
+    <div class="hero-year">
+        <span>Est. 2024</span>
+    </div>
+
+    <div class="scroll-line">
+        <span>Scroll</span>
+    </div>
+</section>
+
+<!-- Featured Projects -->
+<section class="featured">
+    <div class="container">
+        <div class="featured-header" data-aos="fade-up">
+            <div>
+                <p class="featured-label">Selected Work</p>
+                <h2 class="featured-title">Featured Projects</h2>
+            </div>
+            <a href="/projects" class="featured-link">View All Projects</a>
+        </div>
+
+        <div class="project-showcase">
+            <div class="project-card" data-aos="fade-up">
+                <div class="project-card-visual">
+                    <div class="project-thumb project-visual-1"></div>
+                </div>
+                <div class="project-info">
+                    <p class="project-category">Residential</p>
+                    <h3 class="project-name">남양주 힐사이드 레지던스</h3>
+                    <p class="project-location">Namyangju, Korea — 2025</p>
+                </div>
+            </div>
+            <div class="project-card" data-aos="fade-up" data-aos-delay="150">
+                <div class="project-card-visual tall">
+                    <div class="project-thumb project-visual-2"></div>
+                </div>
+                <div class="project-info">
+                    <p class="project-category">Commercial</p>
+                    <h3 class="project-name">덕소 아트 갤러리</h3>
+                    <p class="project-location">Deokso, Korea — 2024</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="project-showcase">
+            <div class="project-card" data-aos="fade-up">
+                <div class="project-card-visual tall">
+                    <div class="project-thumb project-visual-3"></div>
+                </div>
+                <div class="project-info">
+                    <p class="project-category">Interior</p>
+                    <h3 class="project-name">와부 라운지 카페</h3>
+                    <p class="project-location">Wabu, Korea — 2025</p>
+                </div>
+            </div>
+            <div class="project-card" data-aos="fade-up" data-aos-delay="150">
+                <div class="project-card-visual">
+                    <div class="project-thumb project-visual-4"></div>
+                </div>
+                <div class="project-info">
+                    <p class="project-category">Renovation</p>
+                    <h3 class="project-name">진접 복합문화공간</h3>
+                    <p class="project-location">Jinjeop, Korea — 2024</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Statement -->
+<section class="statement">
+    <div class="container">
+        <div class="statement-inner" data-aos="fade-up">
+            <p class="statement-text">
+                우리는 공간이 사람에게 미치는 <em>보이지 않는 힘</em>을 믿습니다.
+                빛, 재료, 구조의 조화를 통해 일상을 바꾸는 건축을 만듭니다.
+            </p>
+            <p class="statement-author">— Lee Hyeokjae, Founder</p>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-inner">
+            <span class="footer-logo">SEOAN</span>
+            <div class="footer-links">
+                <a href="/">Home</a>
+                <a href="/projects">Projects</a>
+                <a href="/about">About</a>
+            </div>
+            <p class="footer-copy">&copy; 2026 Seoan Design Studio</p>
+        </div>
+    </div>
+</footer>
+
+<script th:src="@{/js/main.js}"></script>
+</body>
+</html>

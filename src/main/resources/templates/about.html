@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About — SEOAN DESIGN</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100;300;400;500;700;900&family=Montserrat:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="navbar scrolled" id="navbar">
+    <div class="nav-container">
+        <a href="/" class="logo">
+            <span class="logo-text">SEOAN</span>
+        </a>
+        <div class="nav-links" id="navLinks">
+            <a href="/">Home</a>
+            <a href="/projects">Projects</a>
+            <a href="/about" class="active">About</a>
+        </div>
+        <button class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</nav>
+
+<!-- About Hero -->
+<section class="about-hero">
+    <div class="container">
+        <div data-aos="fade-up">
+            <p class="about-hero-label">About Studio</p>
+            <h1 class="about-hero-title">공간에 깊이를<br>더하는 사람들</h1>
+        </div>
+        <div data-aos="fade-up" data-aos-delay="200">
+            <p class="about-hero-text">
+                서안 디자인 스튜디오는 건축, 인테리어, 리노베이션을 아우르는
+                종합 디자인 스튜디오입니다. 경기도 남양주를 기반으로
+                공간이 가진 고유한 맥락과 사용자의 삶을 깊이 이해하고,
+                그 안에서 최적의 디자인 솔루션을 찾습니다.
+            </p>
+            <br>
+            <p class="about-hero-text">
+                우리는 트렌드를 좇기보다 시간이 지나도 변하지 않는
+                본질적 아름다움을 추구합니다. 정직한 재료, 정제된 디테일,
+                그리고 빛과 공간의 대화가 만들어내는 경험 —
+                그것이 서안이 추구하는 건축입니다.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Philosophy -->
+<section class="philosophy">
+    <div class="container">
+        <div class="philosophy-grid">
+            <div class="philosophy-item" data-aos="fade-up">
+                <p class="philosophy-number">01</p>
+                <h3 class="philosophy-title">맥락을 읽다</h3>
+                <p class="philosophy-desc">
+                    모든 프로젝트는 고유한 맥락 위에 존재합니다.
+                    대지의 지형, 주변 환경, 그리고 그곳에 살아갈 사람들의
+                    이야기를 먼저 듣는 것에서 디자인이 시작됩니다.
+                </p>
+            </div>
+            <div class="philosophy-item" data-aos="fade-up" data-aos-delay="100">
+                <p class="philosophy-number">02</p>
+                <h3 class="philosophy-title">본질에 집중하다</h3>
+                <p class="philosophy-desc">
+                    불필요한 장식을 걷어내고 공간의 본질에 집중합니다.
+                    재료 본연의 물성, 빛의 흐름, 구조의 정직함이
+                    만들어내는 절제된 아름다움을 추구합니다.
+                </p>
+            </div>
+            <div class="philosophy-item" data-aos="fade-up" data-aos-delay="200">
+                <p class="philosophy-number">03</p>
+                <h3 class="philosophy-title">경험을 만들다</h3>
+                <p class="philosophy-desc">
+                    건축은 단순한 형태가 아닌 경험입니다.
+                    문을 열었을 때의 첫인상, 창문 너머의 풍경,
+                    계절에 따라 달라지는 빛 — 모든 순간을 디자인합니다.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Team -->
+<section class="team">
+    <div class="container">
+        <div class="team-header" data-aos="fade-up">
+            <p class="team-label">Our Team</p>
+            <h2 class="team-title">People</h2>
+        </div>
+        <div class="team-grid">
+            <div class="team-member" data-aos="fade-up">
+                <div class="team-photo">
+                    <div class="team-photo-bg team-photo-1">
+                        <span class="team-initial">李</span>
+                    </div>
+                </div>
+                <h3 class="team-name">이혁재</h3>
+                <p class="team-role">Founder &amp; Creative Director</p>
+            </div>
+            <div class="team-member" data-aos="fade-up" data-aos-delay="100">
+                <div class="team-photo">
+                    <div class="team-photo-bg team-photo-2">
+                        <span class="team-initial">金</span>
+                    </div>
+                </div>
+                <h3 class="team-name">김서연</h3>
+                <p class="team-role">Lead Architect</p>
+            </div>
+            <div class="team-member" data-aos="fade-up" data-aos-delay="200">
+                <div class="team-photo">
+                    <div class="team-photo-bg team-photo-3">
+                        <span class="team-initial">朴</span>
+                    </div>
+                </div>
+                <h3 class="team-name">박준호</h3>
+                <p class="team-role">Interior Design Director</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section class="contact" id="contact">
+    <div class="container">
+        <div class="contact-grid">
+            <div>
+                <p class="contact-label" data-aos="fade-up">Get in Touch</p>
+                <h2 class="contact-title" data-aos="fade-up" data-aos-delay="100">
+                    프로젝트를<br>시작해보세요
+                </h2>
+                <p class="contact-desc" data-aos="fade-up" data-aos-delay="200">
+                    새로운 공간에 대한 아이디어가 있으시다면<br>
+                    편하게 연락주세요. 함께 이야기 나누겠습니다.
+                </p>
+
+                <div data-aos="fade-up" data-aos-delay="300">
+                    <div class="contact-item">
+                        <p class="contact-item-label">Phone</p>
+                        <p class="contact-item-value">
+                            <a href="tel:010-9009-2821">010-9009-2821</a><br>
+                            <a href="tel:031-576-2801">031-576-2801</a>
+                        </p>
+                    </div>
+                    <div class="contact-item">
+                        <p class="contact-item-label">Email</p>
+                        <p class="contact-item-value">
+                            <a href="mailto:seoancc@naver.com">seoancc@naver.com</a>
+                        </p>
+                    </div>
+                    <div class="contact-item">
+                        <p class="contact-item-label">Address</p>
+                        <p class="contact-item-value">
+                            경기도 남양주시 와부읍<br>
+                            덕소로 250, 202호
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form" data-aos="fade-up" data-aos-delay="200">
+                <form id="contactForm">
+                    <div class="form-group">
+                        <label>Name</label>
+                        <input type="text" placeholder="성함을 입력해주세요" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email</label>
+                        <input type="email" placeholder="이메일 주소" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Phone</label>
+                        <input type="tel" placeholder="연락처">
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea rows="4" placeholder="프로젝트에 대해 간략히 알려주세요" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit">Send Message →</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-inner">
+            <span class="footer-logo">SEOAN</span>
+            <div class="footer-links">
+                <a href="/">Home</a>
+                <a href="/projects">Projects</a>
+                <a href="/about">About</a>
+            </div>
+            <p class="footer-copy">&copy; 2026 Seoan Design Studio</p>
+        </div>
+    </div>
+</footer>
+
+<script th:src="@{/js/main.js}"></script>
+</body>
+</html>

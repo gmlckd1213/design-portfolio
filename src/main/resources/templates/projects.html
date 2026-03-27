@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects — SEOAN DESIGN</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100;300;400;500;700;900&family=Montserrat:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="navbar scrolled" id="navbar">
+    <div class="nav-container">
+        <a href="/" class="logo">
+            <span class="logo-text">SEOAN</span>
+        </a>
+        <div class="nav-links" id="navLinks">
+            <a href="/">Home</a>
+            <a href="/projects" class="active">Projects</a>
+            <a href="/about">About</a>
+        </div>
+        <button class="hamburger" id="hamburger">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</nav>
+
+<!-- Page Hero -->
+<section class="page-hero">
+    <div class="container">
+        <p class="page-hero-label" data-aos="fade-up">Our Work</p>
+        <h1 class="page-hero-title" data-aos="fade-up" data-aos-delay="100">Projects</h1>
+        <p class="page-hero-desc" data-aos="fade-up" data-aos-delay="200">
+            주거, 상업, 문화 공간에 이르기까지 —<br>
+            공간의 가능성을 탐구한 작업들입니다.
+        </p>
+    </div>
+</section>
+
+<!-- Filter -->
+<div class="container">
+    <div class="filter-bar" data-aos="fade-up">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="residential">Residential</button>
+        <button class="filter-btn" data-filter="commercial">Commercial</button>
+        <button class="filter-btn" data-filter="interior">Interior</button>
+        <button class="filter-btn" data-filter="renovation">Renovation</button>
+    </div>
+</div>
+
+<!-- Projects Grid -->
+<div class="container">
+    <div class="projects-grid">
+
+        <div class="project-card" data-category="residential" data-aos="fade-up">
+            <div class="project-card-visual">
+                <span class="project-number">01</span>
+                <div class="project-thumb project-visual-1"></div>
+            </div>
+            <div class="project-info">
+                <p class="project-category">Residential</p>
+                <h3 class="project-name">남양주 힐사이드 레지던스</h3>
+                <p class="project-location">Namyangju — 2025</p>
+            </div>
+        </div>
+
+        <div class="project-card" data-category="commercial" data-aos="fade-up" data-aos-delay="100">
+            <div class="project-card-visual">
+                <span class="project-number">02</span>
+                <div class="project-thumb project-visual-2"></div>
+            </div>
+            <div class="project-info">
+                <p class="project-category">Commercial</p>
+                <h3 class="project-name">덕소 아트 갤러리</h3>
+                <p class="project-location">Deokso — 2024</p>
+            </div>
+        </div>
+
+        <div class="project-card" data-category="interior" data-aos="fade-up">
+            <div class="project-card-visual">
+                <span class="project-number">03</span>
+                <div class="project-thumb project-visual-3"></div>
+            </div>
+            <div class="project-info">
+                <p class="project-category">Interior</p>
+                <h3 class="project-name">와부 라운지 카페</h3>
+                <p class="project-location">Wabu — 2025</p>
+            </div>
+        </div>
+
+        <div class="project-card" data-category="renovation" data-aos="fade-up" data-aos-delay="100">
+            <div class="project-card-visual">
+                <span class="project-number">04</span>
+                <div class="project-thumb project-visual-4"></div>
+            </div>
+            <div class="project-info">
+                <p class="project-category">Renovation</p>
+                <h3 class="project-name">진접 복합문화공간</h3>
+                <p class="project-location">Jinjeop — 2024</p>
+            </div>
+        </div>
+
+        <div class="project-card" data-category="residential" data-aos="fade-up">
+            <div class="project-card-visual">
+                <span class="project-number">05</span>
+                <div class="project-thumb project-visual-2"></div>
+            </div>
+            <div class="project-info">
+                <p class="project-category">Residential</p>
+                <h3 class="project-name">별내 모던 하우스</h3>
+                <p class="project-location">Byeollae — 2024</p>
+            </div>
+        </div>
+
+        <div class="project-card" data-category="commercial" data-aos="fade-up" data-aos-delay="100">
+            <div class="project-card-visual">
+                <span class="project-number">06</span>
+                <div class="project-thumb project-visual-1"></div>
+            </div>
+            <div class="project-info">
+                <p class="project-category">Commercial</p>
+                <h3 class="project-name">다산 오피스 빌딩</h3>
+                <p class="project-location">Dasan — 2025</p>
+            </div>
+        </div>
+
+        <div class="project-card" data-category="interior" data-aos="fade-up">
+            <div class="project-card-visual">
+                <span class="project-number">07</span>
+                <div class="project-thumb project-visual-4"></div>
+            </div>
+            <div class="project-info">
+                <p class="project-category">Interior</p>
+                <h3 class="project-name">퇴계원 레스토랑</h3>
+                <p class="project-location">Toegyewon — 2024</p>
+            </div>
+        </div>
+
+        <div class="project-card" data-category="renovation" data-aos="fade-up" data-aos-delay="100">
+            <div class="project-card-visual">
+                <span class="project-number">08</span>
+                <div class="project-thumb project-visual-3"></div>
+            </div>
+            <div class="project-info">
+                <p class="project-category">Renovation</p>
+                <h3 class="project-name">화도 단독주택 리노베이션</h3>
+                <p class="project-location">Hwado — 2025</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-inner">
+            <span class="footer-logo">SEOAN</span>
+            <div class="footer-links">
+                <a href="/">Home</a>
+                <a href="/projects">Projects</a>
+                <a href="/about">About</a>
+            </div>
+            <p class="footer-copy">&copy; 2026 Seoan Design Studio</p>
+        </div>
+    </div>
+</footer>
+
+<script th:src="@{/js/main.js}"></script>
+</body>
+</html>
